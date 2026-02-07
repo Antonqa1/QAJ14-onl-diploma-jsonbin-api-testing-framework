@@ -1,0 +1,27 @@
+{
+  "name": "diploma-task2-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Antonqa1/Diploma-task2-3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Antonqa1/Diploma-task2-3/issues"
+  },
+  "homepage": "https://github.com/Antonqa1/Diploma-task2-3#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.1",
+    "@types/node-fetch": "^2.6.13"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
